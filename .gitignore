@@ -1,0 +1,20 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tsbuildinfo
+/package-lock.json
+.coverage
+htmlcov/
+node_modules/
+dist/
+*.db
+*.sqlite3
+# Official challenge dataset: keep local until redistribution permission is confirmed.
+/twiggy_genie_v1/*.csv
+/twiggy_genie_v1/*.json
+.DS_Store
