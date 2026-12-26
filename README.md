@@ -25,7 +25,7 @@ Use it as `Authorization: Bearer <token>` on the MCP endpoint. In the web app, s
 | Tool-call streaming | Done; replies are not streamed word by word |
 | Order history ("my usual") | Done |
 | Voice input and output (Chrome/Edge), Hinglish and Tanglish replies, time-of-day suggestion | Implemented |
-| Live tracking | Polling, not SSE/WebSocket |
+| Live tracking | Polling|
 
 ## Architecture and stack
 FastAPI, SQLAlchemy (SQLite locally, PostgreSQL on Supabase), official MCP Python SDK, Gemini function calling, React + TypeScript + Vite. Deployed on Render (API) and Vercel (web). The web agent, REST API and external MCP clients share the same commerce rules. See [ARCHITECTURE.md](ARCHITECTURE.md) for details.
